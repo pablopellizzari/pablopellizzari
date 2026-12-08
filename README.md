@@ -1,6 +1,6 @@
 ## Olá! Tudo bem?
 
-- 🔭 Atualmente atuo no suporte técnico
+- 🔭 Atualmente atuo na Área de QA
 - 🌱 Estudando desenvolvimento full stack
 
 <div align="center">
