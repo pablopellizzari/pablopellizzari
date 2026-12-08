@@ -3,6 +3,8 @@
 - 🔭 Atualmente atuo na Área de QA
 - 🌱 Estudando desenvolvimento full stack
 
+  portfolio-pablo-pellizzari.vercel.app
+
 
 <div align="center"><br>
   <img alt="JS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
